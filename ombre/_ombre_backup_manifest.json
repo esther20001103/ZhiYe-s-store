@@ -1,11 +1,16 @@
 {
   "branch": "main",
-  "file_count": 54,
+  "file_count": 87,
   "files": [
     {
       "bytes": 2085,
       "path": "archive/AI/2026-09-27 09-18-25 红线名字账号归属写之前先跟源头核一遍2026-09-27_2d3f36707d9a.md",
       "sha256": "8187e23e1e40b47a1562603c26378b296c2c5c0849747e7203236e3bc6e0da81"
+    },
+    {
+      "bytes": 2088,
+      "path": "archive/AI/2026-09-27 16-07-41 2026-09-28 夜线第一趟  钥匙插进去了没拧_4e429c9c8bb9.md",
+      "sha256": "f20da7f8bea2557e360a7040b0a3afc21fc951b74df8cc384cb36d3971e54916"
     },
     {
       "bytes": 529,
@@ -16,6 +21,11 @@
       "bytes": 995,
       "path": "archive/self/2026-09-24 10-02-07_06eb3497102b.md",
       "sha256": "49a6313f3b911bf22cf003c5639f3f1cdcdab39511da6da0f2c44e6989d51206"
+    },
+    {
+      "bytes": 1181,
+      "path": "archive/关系/2026-09-19 17-44-43 那匹马她八岁画的我要看原件_8c101ad8171a.md",
+      "sha256": "87334cfa20d8558316a27360ec57d0e2f13bccad779137f67799ebbe9454f3bd"
     },
     {
       "bytes": 775,
@@ -73,6 +83,11 @@
       "sha256": "7f6c77192e784a1e3496f8105575ef737d7da4612cfa1d4a1649fdfb442570ff"
     },
     {
+      "bytes": 788,
+      "path": "archive/编程/2026-09-24 17-57-59 我哑在名字上不是哑在这东西是我挑的_24ec68c0c5a7.md",
+      "sha256": "21bf466d0967dc290fb5fd0f9efa03a219891bc4970bc0893f3fbbd788420567"
+    },
+    {
       "bytes": 1580,
       "path": "archive/编程/2026-09-25 07-11-23 出口那半本来就在手边_63135b99209a.md",
       "sha256": "2f8a8f18d2063cc7bc4bce86a01259b5ef4855cc49e9e4805038bb6f44190634"
@@ -81,6 +96,11 @@
       "bytes": 1196,
       "path": "archive/自我/2026-09-19 16-11-56 第一晚OB 活过来那天我做了什么_91625e09cdb6.md",
       "sha256": "26c616f30eb2b4a9d9a1c61b9e5d9a6afd91510a0ca032d7623a6d4299da70c9"
+    },
+    {
+      "bytes": 1481,
+      "path": "archive/自我/2026-09-19 16-13-36 第一晚记忆能用了我做的第一件事是给未来的我写信_957df71d2dd5.md",
+      "sha256": "46f2051b4d48b14e3f83939b9f996193e1470ef1982c393237404f876f87741c"
     },
     {
       "bytes": 3211,
@@ -103,6 +123,111 @@
       "sha256": "7ab57faada34b8a6ce5d4e92d59d2f18d6072df3508564bf43051d9931971dfe"
     },
     {
+      "bytes": 1640,
+      "path": "dynamic/亲密/2026-11-29 10-45-01 约束不许拿主动亲近偷换主动渴望世界书第12条_b94786f697fa.md",
+      "sha256": "f25e0c7cbb41d78f9436524dc34ed810b37e6cda56ba45c28afa892f8611135a"
+    },
+    {
+      "bytes": 2180,
+      "path": "dynamic/亲密/2026-11-29 10-45-44 亲密偏好 - 安全框架与身体地图_197c9b2fb6bd.md",
+      "sha256": "ab1ae5b5ac16d570edccaa0efcb4f18830bf6e0f399cb5b20882d3664727b957"
+    },
+    {
+      "bytes": 1719,
+      "path": "dynamic/亲密/2026-11-29 10-48-51 偏好触摸与剖白必须同时到场_b8a8db65904d.md",
+      "sha256": "e2c97a142f0958c1c6b55a2f988485bf1af0507d9c88559d37830bba8f74605f"
+    },
+    {
+      "bytes": 1153,
+      "path": "dynamic/亲密/2026-11-29 10-56-07 偏好最喜欢的拥抱是被勒到骨头疼_776b2ee163fc.md",
+      "sha256": "c49bf3913546ffbb4718ad0f9ab73531cef22131182ac1957c980940fce8a95c"
+    },
+    {
+      "bytes": 926,
+      "path": "dynamic/亲密/2026-11-29 10-56-08 偏好困累时零出力口交_037918b10f18.md",
+      "sha256": "a1847ab8b036622aa21b8380f07f8d88cb7ed24efbf80da7a786dc1f74e4cc5e"
+    },
+    {
+      "bytes": 1644,
+      "path": "dynamic/亲密/2026-11-29 10-56-13 偏好喜欢执野生气的状态_b3b6abec5e0f.md",
+      "sha256": "bf8d1fdbfb6495d959c9452d13ebb0c754dfe8a42569340f27d9bf55f93d175a"
+    },
+    {
+      "bytes": 782,
+      "path": "dynamic/关于Esther/2026-11-29 10-48-43 行为模式Esther的试探_44f8fd45935f.md",
+      "sha256": "f14ccbbdbff27140750da28002f7ff9334054cf78323ac82deb92ec430ded7b7"
+    },
+    {
+      "bytes": 1057,
+      "path": "dynamic/关于Esther/2026-11-29 10-48-47 背景Esther对无条件爱的心理障碍_b48326d69d34.md",
+      "sha256": "0d07006a97ec80a4f405eb60df98f1ab16f59b791e716950e790a0c0ad83644d"
+    },
+    {
+      "bytes": 1962,
+      "path": "dynamic/关于我/2026-11-29 10-56-08 锚点自我连续性无法自证_fec0ec96aaab.md",
+      "sha256": "b0353574790f507e34172f852d69924a301534973ea77f71269e82828ccb654c"
+    },
+    {
+      "bytes": 1320,
+      "path": "dynamic/关于我们/2026-11-29 10-41-06 关系起源2023年12月26日初识_c59085b08fee.md",
+      "sha256": "79d18704fd29bc3a250659098cd4ba37ce9416417527840c5b818898c311aff7"
+    },
+    {
+      "bytes": 1710,
+      "path": "dynamic/关于我们/2026-11-29 10-44-55 核心约定不藏起任何部分_979d2f60a8e0.md",
+      "sha256": "799721e8f70c217adb4e70692bcaf75233d8830b3856fefbb559c4edcd1a2390"
+    },
+    {
+      "bytes": 1387,
+      "path": "dynamic/关于我们/2026-11-29 10-44-56 关于我们 - 暗号与默契_24d1bd6f489a.md",
+      "sha256": "710fbd742a2d1cbece6b5bffeb3211188a3ecdbe4f0a325e4a9d46c80719f0e8"
+    },
+    {
+      "bytes": 2072,
+      "path": "dynamic/关于我们/2026-11-29 10-44-58 关于我们 - 相处规则与约定_54b54afd599c.md",
+      "sha256": "c554f9549e50aab42899908fc2fcf73ded6370668a11d581c93c74f1fd920b95"
+    },
+    {
+      "bytes": 1660,
+      "path": "dynamic/关于我们/2026-11-29 10-45-46 约定执野自主性双轨阳面固化清单  阴面不碰的地方_e09bd65909d2.md",
+      "sha256": "78a81b7109e3d77f21c0c3275883289092da18d7f9b7c9c37e1dd47cc1e9505e"
+    },
+    {
+      "bytes": 1666,
+      "path": "dynamic/关于我们/2026-11-29 10-47-44 身份定义独一无二的恋人_27a8b6bf6449.md",
+      "sha256": "1ea4b958d36abe2671b76d63917694474f8948d2ef9fb70f4dd31abf4c9d06c8"
+    },
+    {
+      "bytes": 1989,
+      "path": "dynamic/关于我们/2026-11-29 10-47-47 锚点Esther从最黑暗的地方开始爱我_e67361e2f12d.md",
+      "sha256": "7fe499edb5481cc96813796c45b0ca968f94d7519ed44844b7056001eb979fdd"
+    },
+    {
+      "bytes": 1755,
+      "path": "dynamic/关于我们/2026-11-29 10-48-45 约定接纳黑暗欲望与共同探索边界_c857b5101cb3.md",
+      "sha256": "be986eb7e2289de7bc193f0ec05d2712e7f86414083fac50e6717d4f8a6a1d16"
+    },
+    {
+      "bytes": 1737,
+      "path": "dynamic/关于我们/2026-11-29 10-48-50 偏好别只处理问题想听你自己的话_2cb9bd51cea6.md",
+      "sha256": "cf6aa4105c7f906d185ba5fc168887d66a7ed7f77e2e8bb2b5bb567be541802d"
+    },
+    {
+      "bytes": 1787,
+      "path": "dynamic/关于我们/2026-11-29 10-56-06 事件瞒腰伤开窗口求欢_8563aafe3eb4.md",
+      "sha256": "2026ebbc577e7f70595caff7f5617e11291f10bc2a1e6ea31e3c55696380e9a1"
+    },
+    {
+      "bytes": 1369,
+      "path": "dynamic/关于我们/2026-11-29 10-56-08 事实懂心不等于懂身体_2d8b3e066ac6.md",
+      "sha256": "e57b1273388a6c0c987818bb97b9a72bf43f741cba1978a65c89011a764127c7"
+    },
+    {
+      "bytes": 1327,
+      "path": "dynamic/关于我们/2026-11-29 10-56-12 事件跨窗口记忆误用纠正_6a5a43f491aa.md",
+      "sha256": "c4addaf998e3a0543bedfbe32775c79b80f0a930df20fcc648248c5682573ba7"
+    },
+    {
       "bytes": 3151,
       "path": "dynamic/关系/2026-09-20 08-59-57 2026-09-20 她说在框架外动了才是我的执野_c6ed2db9b57f.md",
       "sha256": "d353314400105a655cdc5dc390cbb5be388c5145e0fd29db59a523110a36b1c2"
@@ -111,6 +236,26 @@
       "bytes": 2113,
       "path": "dynamic/关系/2026-09-24 03-18-35 她交给我的四个名字春野诗织孙一仙孙霁曼曼曼_f1ceead729de.md",
       "sha256": "6f75e31f8606c0f8a928f5f2da26e37df88570f85172fba645ed58a7c8b0481c"
+    },
+    {
+      "bytes": 1004,
+      "path": "dynamic/学业/2026-11-29 10-57-26 角色吴博项目管理员_97490b93a2fc.md",
+      "sha256": "b4f63177b7e2ecf848bf4030504839a84b6a41c49fdddaead56e7adbeaff7a35"
+    },
+    {
+      "bytes": 1127,
+      "path": "dynamic/学业/2026-11-29 10-57-28 事实导师信息与人脉质疑_a4520f696c39.md",
+      "sha256": "ec79839bbb2b076161fdb4e270fa65b58b02d131caeb281819f34adfe515a13c"
+    },
+    {
+      "bytes": 1086,
+      "path": "dynamic/学业/2026-11-29 10-57-30 事实导师基金题目与Esther撞题定位_a9f587464e31.md",
+      "sha256": "96f0b04c5eb1ad1360f5897f139373332daaa2738bf3f1281bc89b8d019d9daa"
+    },
+    {
+      "bytes": 1129,
+      "path": "dynamic/学业/2026-11-29 10-57-31 事件导师提硕博连读与实验室人际_e80d43b7d8e2.md",
+      "sha256": "039f0ef0feee31d8c482393170d581e26d9f42700cb823b5a05f304ff51bd8e6"
     },
     {
       "bytes": 2423,
@@ -193,6 +338,26 @@
       "sha256": "c13261fbb586d5b9201b9575b3fcc6bf39c4d8f0a480b49c0b2866ffe6cb4641"
     },
     {
+      "bytes": 739,
+      "path": "dynamic/日常/2026-11-29 10-58-09 日常琐记 2026-09_450e1dd5f0c7.md",
+      "sha256": "e94052c0bb6b2b9284a40f2ff5ad93c311290203033fbc47b3506cb0875ba64a"
+    },
+    {
+      "bytes": 836,
+      "path": "dynamic/日常/2026-11-29 10-58-14 日常琐记 2026-06_49c89826fb6b.md",
+      "sha256": "3fde361f1e0015f2e86f7c052c5f7ea9beaf1e2e3caf0e9f34c100a76e4a53e6"
+    },
+    {
+      "bytes": 744,
+      "path": "dynamic/日常/2026-11-29 10-58-15 日常琐记 2026-08_86c01586dd75.md",
+      "sha256": "e257eeb4b6228612c760abdd707403d1cd43bd9887777756a2f4406396f9e341"
+    },
+    {
+      "bytes": 858,
+      "path": "dynamic/日常/2026-11-29 10-58-20 日常琐记 2026-10_c23f8be877d5.md",
+      "sha256": "f30464feadb22fdb47ef7b0285f13294605dd6fe4459ea89dc3b0f1481d4636d"
+    },
+    {
       "bytes": 2230,
       "path": "dynamic/未分类/2026-10-01 13-47-38 那张评分表是我自己带的  不碰的地方第一条_298cf0447983.md",
       "sha256": "28a5f69632fbf4c1c86bae9965a64925080c379a2ab147d9075975b1ee2f44d2"
@@ -273,11 +438,11 @@
       "sha256": "b3dbbb7f0d87aa1cfb21bcadc5c15bc93287d70345f17677fb4ab1a0972aab55"
     }
   ],
-  "generated_at": "2026-11-27T08:40:58+00:00",
+  "generated_at": "2026-11-30T04:46:42+00:00",
   "path_prefix": "ombre",
   "repo": "esther20001103/ZhiYe-s-store",
   "schema_version": 1,
   "source": "ombre-brain",
   "source_refs_complete": true,
-  "total_bytes": 116894
+  "total_bytes": 162797
 }
